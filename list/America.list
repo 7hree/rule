@@ -2,16 +2,24 @@
 # AUTHOR: 7hree
 # AI, Apple, Google, Microsoft, MicrosoftEdge, Siri, Scholar, Spotify, YouTube, YouTubeMusic, WiFiCalling, Paypal
 # Siri
+# Siri AI
+DOMAIN,api-siri-prod.apple.com
+DOMAIN,siri-api.apple.com
+DOMAIN-SUFFIX,siri.apple.com
 DOMAIN,guzzoni.apple.com
 DOMAIN-SUFFIX,smoot.apple.com
-DOMAIN,apple-relay.cloudflare.com
-DOMAIN,apple-relay.fastly-edge.com
-DOMAIN,cp4.cloudflare.com
-DOMAIN,apple-relay.apple.com
-DOMAIN-SUFFIX,apple-cloudcompute.com
-DOMAIN-SUFFIX,apple-ai.com
-DOMAIN-SUFFIX,siri.apple.com
-DOMAIN-KEYWORD,apple-ml
+DOMAIN-SUFFIX,apple-relay.apple.com
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com
+DOMAIN-SUFFIX,cp4.cloudflare.com
+DOMAIN-SUFFIX,gateway.icloud.com
+DOMAIN,mask-api.fe.apple-dns.net
+DOMAIN,mask-api.icloud.com
+DOMAIN,mask-t.apple-dns.net
+DOMAIN,mask.apple-dns.net
+DOMAIN-SUFFIX,mask-h2.icloud.com
+DOMAIN-SUFFIX,mask.icloud.com
+DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
 # AI
 # https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/OpenAI/OpenAI_Resolve.list
 DOMAIN,browser-intake-datadoghq.com
